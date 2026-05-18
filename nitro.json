@@ -1,0 +1,19 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "vibenet"
+  ],
+  "ios": {
+    "iosModuleName": "NitroVibenet"
+  },
+  "android": {
+    "androidNamespace": [
+      "vibenet"
+    ],
+    "androidCxxLibName": "NitroVibenet"
+  },
+  "autolinking": {},
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
