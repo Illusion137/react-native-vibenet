@@ -31,6 +31,7 @@
     "README.md"
   ],
   "scripts": {
+    "prepare": "tsc",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf android/build node_modules/**/android/build lib",
     "lint": "eslint \"**/*.{js,ts,tsx}\" --fix",
@@ -44,14 +45,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jaeheonshim/vibenet.git"
+    "url": "git+https://github.com/Illusion137/react-native-vibenet.git"
   },
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/jaeheonshim/vibenet/issues"
+    "url": "https://github.com/Illusion137/react-native-vibenet/issues"
   },
-  "homepage": "https://github.com/jaeheonshim/vibenet#readme",
+  "homepage": "https://github.com/Illusion137/react-native-vibenet#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
